@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+sitemap: https://Raulfernandez31.github.io/sitemap.xml
