@@ -5,24 +5,30 @@ body{
 }
 
 h1{
-  font-size: 2em;
+  text-align:center;
+}
+
+nav{
+  background-color:#000;
 }
 
 nav ul{
-  list-style-type: none;
+  list-style-type:none;
 }
 
 nav li{
-  display: inline-block;
-  padding: 10px;
+  display:inline-block;
+  width:24%;
+  text-align:center;
 }
 
 nav a{
-  color: black;
+  color:#fff;
+  text-decoration:none;
 }
 
 nav a:hover{
-  color: blue;
+  color:red;
 }
 
 li.activo{
@@ -113,29 +119,4 @@ span.conference{
 }
 span.descenso{
     background-color: red;
-}
-
-.boton-volver {
-position: absolute;
-top: 20px;
-left: 20px;
-background: black;
-color: white;
-border: 1px solid #ddd;
-border-radius: 8px;
-padding: 8px 16px;
-font-size: 25px;
-cursor: pointer;
-transition: 0.2s;
-}
-.boton-volver:hover {
-  background: #e5e5e5;
-}
-.boton-volver a {
-  color: white;
-  text-decoration: none;
-}
-
-.boton-volver:hover a {
-  color: black;
 }
