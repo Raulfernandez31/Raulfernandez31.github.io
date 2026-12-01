@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  padding: 24px 16px 48px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.5;
+}
+main { 
+    max-width: 640px; 
+    margin: 0 auto; 
+    display: grid; 
+    gap: 16px; 
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px;
+}
+h1 { font-size: 22px; margin: 0 0 4px; }
+h2 { font-size: 17px; margin: 0 0 12px; }
+.meta { color: var(--muted); font-size: 14px; margin: 0; }
+
+.score { display: flex; align-items: center; justify-content: space-between; margin-top: 16px; }
+.score .team { font-size: 18px; font-weight: bold; flex: 1; }
+.score .team:last-child { text-align: right; }
+.score .result { font-size: 36px; font-weight: bold; padding: 0 16px; }
+.note { margin: 12px 0 0; font-size: 14px; color: var(--muted); }
+
+.goals { list-style: none; margin: 0; padding: 0; }
+.goals li { display: flex; gap: 12px; padding: 8px 0; border-top: 1px solid var(--line); font-size: 15px; }
+.goals li:first-child { border-top: 0; }
+.goals .min { width: 36px; color: var(--muted); }
+.goals .assist { color: var(--muted); font-size: 13px; }
+
+.bar { display: flex; height: 14px; border-radius: 7px; overflow: hidden; margin: 12px 0 8px; }
+.bar span:nth-child(1) { background: var(--win); }
+.bar span:nth-child(2) { background: var(--draw); }
+.bar span:nth-child(3) { background: var(--loss); }
+.legend { display: flex; justify-content: space-between; font-size: 14px; }
+
+.form { 
+    display: flex; 
+    gap: 8px; 
+    margin-bottom: 12px; 
+}
+.badge {
+  width: 28px; height: 28px; border-radius: 50%;
+  display: grid; place-items: center;
+  color: #fff; font-size: 13px; font-weight: bold;
+}
+.badge.w { background: var(--win); }
+.badge.d { background: var(--draw); }
+.badge.l { background: var(--loss); }
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    font-size: 14px; 
+}
+th, td { 
+    text-align: left; 
+    padding: 8px 6px; 
+    border-top: 1px solid var(--line); 
+}
+th { 
+    color: var(--muted); 
+    font-weight: normal; 
+    border-top: 0; 
+}
+td.r { 
+    text-align: right; 
+    white-space: nowrap; 
+}
+
+footer{
+    text-align: center;
+}
